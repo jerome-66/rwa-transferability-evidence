@@ -1,0 +1,128 @@
+RWA transfer check started 2026-12-23T23:50:22Z | script sha256 688fabdd98b9f0c7809729c7dec178f84c1bcc78ab1807545daaad0171ac3f8c
+
+=== A. Ethereum: can the token be sent to a brand-new wallet? (simulation only) ===
+start block: 26,696,459
+fresh recipient 0xc9dc7a94d533274fdffdc5aff70f3fa96ed923d1: transactions sent 0, code 0x
+
+  USTB  0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e
+    pinned block: 26,696,459
+    on chain: name='Invesco Short Duration US Government Securities Fund' symbol='USTB' supply=48,300,084.18
+    holders found with a balance: 6 (from explorer holder list)
+    holder 0x0a4956a9.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0xc397ba60 | execution reverted]
+    holder 0x1fcc47ee.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0xc397ba60 | execution reverted]
+    holder 0x235adf84.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0xc397ba60 | execution reverted]
+    holder 0xdba942a8.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0xc397ba60 | execution reverted]
+    holder 0xd886e890.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0xc397ba60 | execution reverted]
+    RESULT USTB: of 5 usable holders, new wallet accepted 0, refused 5
+
+  USYC  0x136471a34f6ef19fE571EFFC1CA711fdb8E49f2b
+    pinned block: 26,696,461
+    on chain: name='US Yield Coin' symbol='USYC' supply=15,457,554.82
+    holders found with a balance: 6 (from explorer holder list)
+    holder 0x4e677228.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0x7f63bd0f | execution reverted]
+    holder 0x53106dee.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0x7f63bd0f | execution reverted]
+    holder 0xc7125da0.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0x7f63bd0f | execution reverted]
+    holder 0xed96e247.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0x7f63bd0f | execution reverted]
+    holder 0xb3525a7d.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [custom error 0x7f63bd0f | execution reverted]
+    RESULT USYC: of 5 usable holders, new wallet accepted 0, refused 5
+
+  OUSG  0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92
+    pinned block: 26,696,463
+    on chain: name='Ondo Short-Term U.S. Government Bond Fund' symbol='OUSG' supply=1,011,960.11
+    holders found with a balance: 6 (from explorer holder list)
+    holder 0x391897d4.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: CashKYCSenderReceiver: `to` address must be KYC'd to receive to]
+    holder 0x5ed4ebaf.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: CashKYCSenderReceiver: `to` address must be KYC'd to receive to]
+    holder 0x4307b4c9.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: CashKYCSenderReceiver: `to` address must be KYC'd to receive to]
+    holder 0x4b5086dc.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: CashKYCSenderReceiver: `to` address must be KYC'd to receive to]
+    holder 0x233f8abd.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: CashKYCSenderReceiver: `to` address must be KYC'd to receive to]
+    RESULT OUSG: of 5 usable holders, new wallet accepted 0, refused 5
+
+  USDY  0x96F6eF951840721AdBF46Ac996b59E0235CB985C
+    pinned block: 26,696,464
+    on chain: name='Ondo U.S. Dollar Yield' symbol='USDY' supply=1,090,795,977.97
+    holders found with a balance: 6 (from explorer holder list)
+    holder 0xc882b111.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    holder 0xeeb066ad.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    holder 0xa0533554.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    holder 0xa103f551.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    holder 0x6d542b69.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    RESULT USDY: of 5 usable holders, new wallet accepted 5, refused 0
+
+  PAXG  0x45804880De22913dAFE09f4980848ECE6EcbAf78
+    pinned block: 26,696,466
+    on chain: name='Paxos Gold' symbol='PAXG' supply=428,374.67
+    holders found with a balance: 6 (from explorer holder list)
+    holder 0xf977814e.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    holder 0x5a52e96b.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    holder 0xd2dd7b59.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    holder 0x7d766b06.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    holder 0x3eba306b.. : new wallet=accepted  other holder=accepted  too much=refused  counts=True
+    RESULT PAXG: of 5 usable holders, new wallet accepted 5, refused 0
+
+  BUIDL  0x7712c34205737192402172409a8f7ccef8aa2aec
+    pinned block: 26,696,468
+    on chain: name='BlackRock USD Institutional Digital Liquidity Fund' symbol='BUIDL' supply=160,649,856.20
+    holders found with a balance: 6 (from explorer holder list)
+    holder 0xed71aa0d.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: Wallet not in registry service]
+    holder 0x71374270.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: Wallet not in registry service]
+    holder 0xb48cfe40.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: Wallet not in registry service]
+    holder 0xa318d9af.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: Wallet not in registry service]
+    holder 0xe6a8cc63.. : new wallet=refused  other holder=accepted  too much=refused  counts=True  [Error: Wallet not in registry service]
+    RESULT BUIDL: of 5 usable holders, new wallet accepted 0, refused 5
+
+=== B. Rayls mainnet snapshot ===
+  chain id 72957 (documented: 72957), head block 17,077,431
+  tokens listed by explorer.rayls.com: 67 (complete list: True)
+    USDr         USD Rayls                          ERC-20   holders=1274
+    RLS          Rayls                              ERC-20   holders=927
+    USDC.e       Bridged USDC (Stargate)            ERC-20   holders=17
+    ALGB-POS     Algebra Positions NFT-V2           ERC-721  holders=12
+    BRL1.p       Bridged BRL1 (Polygon)             ERC-20   holders=9
+    mREAL        Mock Real Stable Coin              ERC-20   holders=9
+    RLSTKONE02   Rayls Token One 02                 ERC-20   holders=9
+    AMC01        AMC TIDC                           ERC-20   holders=8
+    TKONE01      TokenOne TIDC                      ERC-20   holders=7
+    PUBLDRM01    VIRTU                              ERC-20   holders=7
+    BRLT         BRLT Token                         ERC-20   holders=5
+    BORAANTECIPA BORA ANTECIPAR TOKEN               ERC-20   holders=4
+    BRLN         BRLN                               ERC-20   holders=4
+    BRLN         BRLN                               ERC-20   holders=4
+    amfiOne      AmFi CDI + 5%                      ERC-20   holders=3
+    TKONE02      TokenOne TIDC02                    ERC-20   holders=3
+    USDA         USDA                               ERC-20   holders=3
+    WETH         WETH                               ERC-20   holders=3
+    ANTECIPE01 4 ANTECIEPE-01 4                     ERC-20   holders=2
+    ANTECIPE01 2 ANTECIEPE-1 2                      ERC-20   holders=2
+    CDBTST01     Ativo de Teste da Plataforma Droom ERC-20   holders=2
+    DROOM        Droom Stable Rayls                 ERC-20   holders=2
+    nmRcv        NimoReceivablesVault               ERC-20   holders=2
+    PRIVDRM01    PRIME                              ERC-20   holders=2
+    USD₮0        Stargate USD₮0 (Bridged)           ERC-20   holders=2
+    TKNONETest1  Token One Test 1                   ERC-20   holders=2
+    3D1SRB       1ª Emissao - Serie A               ERC-20   holders=1
+    3DSRA1       1ª Emissao - Serie A - Lote I      ERC-20   holders=1
+    AJ           AJ TEST                            ERC-20   holders=1
+    ALGB-POS     Algebra Positions NFT-V2           ERC-721  holders=1
+    amfiTest     AmFi test                          ERC-20   holders=1
+    ANTECIPE001  ANTECIEPE 001 1                    ERC-20   holders=1
+    RCV          ANTECIEPE 001-Receivable           ERC-20   holders=1
+    RCV          ANTECIEPE-01-Receivable            ERC-20   holders=1
+    ANTECIPE1    ANTECIPE 1                         ERC-20   holders=1
+    ANTECIPE 3   ANTECIPE - CARTÕES 3               ERC-20   holders=1
+    CDBTST01     Ativo de Teste da Plataforma Droom ERC-20   holders=1
+    BRL1         BRL1 Mock                          ERC-20   holders=1
+    BRLN         BRLN                               ERC-20   holders=1
+    CDBTST01     CDB Capitare Test                  ERC-20   holders=1
+  Note: a name missing here says nothing about private Rayls networks, which this public explorer does not cover.
+
+=== C. Copies of the RWA.xyz pages ===
+  saved networks: 6,884,775 bytes
+  saved framework: 138,940 bytes
+  saved USTB: 376,866 bytes
+  saved USYC: 391,296 bytes
+  saved OUSG: 352,062 bytes
+  saved USDY: 590,302 bytes
+  saved PAXG: 560,339 bytes
+  saved BUIDL: 514,605 bytes
+
+Finished 2026-12-23T23:54:16Z
