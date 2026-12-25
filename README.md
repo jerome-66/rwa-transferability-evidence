@@ -32,7 +32,7 @@ Verify the archive using:
 
 Compare the result with the archive SHA-256 in `RWA_ASSET_HASH_REGISTER_20261224.txt`. Individual HTML snapshots can be checked after extracting the ZIP.
 
-The corrected script SHA-256 is `688fabdd98b9f0c7809729c7dec178f84b1cc78ab1807545daaad0171ac3f8c`.
+The corrected script SHA-256 is `688fabdd98b9f0c7809729c7dec178f84c1bcc78ab1807545daaad0171ac3f8c`.
 
 ## Further documentation
 See the [Reproducibility Guide](REPRODUCIBILITY.md) for methodology, evidence sources, limitations and reproduction instructions.
