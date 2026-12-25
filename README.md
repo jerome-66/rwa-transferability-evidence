@@ -10,6 +10,8 @@ This evidence bundle records a historical RWA.xyz snapshot, simulated Ethereum t
 - `RWA_FINAL_PAGES_235022.zip` — captured RWA.xyz HTML snapshots.
 - `RWA_ASSET_HASH_REGISTER_20261224.txt` — original integrity register.
 
+- `REPRODUCIBILITY.md` — detailed methodology, evidence sources and reproduction instructions.
+,
 ## Important interpretation limits
 The Ethereum checks used `eth_call` simulations, not broadcast transactions. Findings apply only to the sampled holder paths and pinned blocks; they do not establish universal transfer policy. The too-large amount checks are sanity checks, not proof of transfer caps. RWA.xyz's “Distributed” classification does not mean permissionless or unrestricted. The Rayls explorer snapshot is public-network evidence only; it does not establish conditions on private Rayls Sovereign networks. The 67 Rayls token records include test/mock assets, bridged assets and NFTs, so they must not all be described as production RWAs.
 
@@ -22,7 +24,18 @@ The corrected script encodes Boolean query values in lowercase before URL encodi
 - Rayls chain ID: `72957`; explorer head block: `17077431`.
 
 ## Hash verification
-Run `sha256sum` on the five evidence files and compare with `RWA_ASSET_HASH_REGISTER_20261224.txt`. The script SHA-256 must equal `688fabdd98b9f0c7809729c7dec178f84c1bcc78ab1807545daaad0171ac3f8c`.
+The hash register records the SHA-256 of the captured ZIP archive and each of the six HTML snapshots inside it.
+
+Verify the archive using:
+
+`sha256sum RWA_FINAL_PAGES_235022.zip`
+
+Compare the result with the archive SHA-256 in `RWA_ASSET_HASH_REGISTER_20261224.txt`. Individual HTML snapshots can be checked after extracting the ZIP.
+
+The corrected script SHA-256 is `688fabdd98b9f0c7809729c7dec178f84b1cc78ab1807545daaad0171ac3f8c`.
+
+## Further documentation
+See the [Reproducibility Guide](REPRODUCIBILITY.md) for methodology, evidence sources, limitations and reproduction instructions.
 
 ## Reproducibility caveat
 This bundle includes the exact script and captured outputs, but not the original full runtime environment, API credentials, or all endpoint configuration. Re-running against live endpoints may return different state and results.
