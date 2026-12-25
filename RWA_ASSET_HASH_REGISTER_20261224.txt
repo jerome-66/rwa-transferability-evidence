@@ -1,0 +1,53 @@
+RWA ASSET EVIDENCE HASH REGISTER
+================================
+
+Snapshot date: 2026-12-23
+Source archive: RWA_FINAL_PAGES_235022.zip
+
+ARCHIVE SHA-256
+e9d39652b07057f6660896d74b5949bd398853f5905c166f261a6d6112dedc4a
+
+ASSET PAGE SNAPSHOTS
+--------------------
+
+USTB.html
+Size: 376866 bytes
+SHA-256: 6aaca9bc5620b55eef458271c430636808d9a9976f75b07a101f71d93a27c14b
+
+USYC.html
+Size: 391296 bytes
+SHA-256: d3a658cc0701286806b8e84d47b5cb755e2b25242918a1892a4fba8e6f5b8bee
+
+OUSG.html
+Size: 352062 bytes
+SHA-256: 0cd52071b24165cc3c21bf67dda83ae0233621420ef0f7fba9d70cf21bdc13d5
+
+USDY.html
+Size: 590302 bytes
+SHA-256: 880d5293277a9a64d402e1bcb6f54e32f9500780bf6999566e6d10f836d24f3f
+
+PAXG.html
+Size: 560339 bytes
+SHA-256: 6b8f28e4096ef4bc9a17472b3e741d449006dceab4d68ccf3f9d9ca7f942fd55
+
+BUIDL.html
+Size: 514605 bytes
+SHA-256: fa7af641da572262d60ee48e17574a51a56eaa164f3e9e187369e9e26c3c0845
+
+RWA.XYZ CLASSIFICATION SNAPSHOT
+--------------------------------
+USTB: Distributed; transferable within whitelist
+USYC: Distributed; transferable within whitelist
+OUSG: Distributed; transferable within whitelist
+USDY: Distributed; transferable without restrictions
+PAXG: Distributed; transferable with blacklist
+BUIDL: Distributed; transferable within whitelist
+
+NOTE
+----
+These are hashes of the HTML files inside the saved ZIP archive.
+They identify the captured files; they do not prove that the pages
+remain unchanged on the live RWA.xyz website.
+
+Transfer simulations are documented separately in the original
+results TXT and JSON files. Simulations were not actual transfers.
